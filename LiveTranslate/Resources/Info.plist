@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.ccs.LiveTranslate</string>
+<key>CFBundleExecutable</key><string>LiveTranslate</string>
+<key>CFBundleName</key><string>LiveTranslate</string>
+<key>CFBundleDisplayName</key><string>LiveTranslate</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>0.2.2</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSpeechRecognitionUsageDescription</key><string>将所选应用播放的日语转成字幕，使用本机语音资源。</string>
+<key>NSAudioCaptureUsageDescription</key><string>处理所选播放应用的声音，仅用于本机字幕翻译。</string>
+<key>NSScreenCaptureUsageDescription</key><string>识别你选定的窗口内的日文歌词。不会保存或上传画面。</string>
+</dict></plist>

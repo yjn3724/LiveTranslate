@@ -1,0 +1,1 @@
+b6b9fc627cfff34cdbd57907f4427d8cddc1acccdfe088281866268a339a40a8  LiveTranslate-0.2.2-macOS-arm64.zip

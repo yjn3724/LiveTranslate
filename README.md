@@ -24,6 +24,14 @@
 
 ## 效果展示
 
+### 控制台 · 自动模式
+
+右侧的「声音检测」显示当前为演唱。左侧青色虚线框标出日文歌词的识别范围，双击预览就能放大调整。
+
+<p align="center">
+  <img src="LiveTranslate/docs/screenshots/console.png" width="620" alt="LiveTranslate 控制台处于自动模式，正在识别 Safari 窗口。左侧预览框选了日文歌词，右侧显示演唱状态和声音检测条。">
+</p>
+
 ### 主持人串场 · 语音转写
 
 主持人介绍下一组嘉宾时，LiveTranslate 从音轨识别日语，在画面下方同时显示日文原文和简体中文译文。

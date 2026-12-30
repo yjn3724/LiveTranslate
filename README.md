@@ -1,10 +1,28 @@
 # LiveTranslate
 
-在 Apple 芯片的 Mac 上看日语直播或本地视频时，LiveTranslate 可以把对白和画面里的日文歌词翻译成简体中文。语音识别、画面识别和翻译都在本机完成，无需 API 密钥。
+最近 token 大富裕，而且正好准备看红白，就顺手 AI slop 了一个实时演唱会翻译软件（日语 to 中文）。
+
+原理也很简单，首先通过 Apple SoundAnalysis 判断当前是日常对话还是音乐环节。
+
+日常对话基于 Apple SpeechTranscriber 进行实时语音识别（ASR），音乐环节因为红白自带日文歌词，所以直接基于 Apple Vision 进行画面文字识别（OCR）。最后统一通过 Apple Translation 进行日译中。
+
+因为歌曲部分可以直接读字幕，效果比用 ASR 硬听歌词好得多。不过主持人的 talk 环节就一般了，尤其是涉及人名和多人对话的时候。
+
+另一个好处是整套方案完全基于 macOS 原生框架，不需要自己部署 ASR 模型，也不需要调用云端 API。装好系统语言包就可以离线使用了。
+
+不过仔细想想，talk 环节没有字幕，但是唱歌反而有字幕的节目，我平时看的好像也只有红白了，，，
 
 **[下载 LiveTranslate 0.2.2（Apple 芯片版）](https://raw.githubusercontent.com/yjn3724/LiveTranslate/main/Releases/LiveTranslate-0.2.2-macOS-arm64.zip)** · [校验值](Releases/SHA256SUMS.txt) · [浏览源码](LiveTranslate/Sources)
 
-## 实际效果
+## 关于部署与使用
+
+1. 在 GitHub Releases 中下载压缩包，解压后打开 LiveTranslate.app。
+2. 在「系统设置 → 通用 → 语言与地区 → 翻译语言」中下载日语和简体中文离线翻译包。
+3. 打开软件，在「诊断」中确认日语语音识别和翻译资源是否就绪。
+4. 点击「选择窗口并开始」，选择正在播放演唱会的浏览器或者播放器窗口。
+5. 双击预览画面，框选日文歌词所在区域，就可以开始使用了。节奏比较快的歌曲可以开启「快歌」模式。
+
+## 效果展示
 
 ### 主持人串场 · 语音转写
 

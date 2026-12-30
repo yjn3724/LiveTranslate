@@ -2,7 +2,7 @@
 
 在 Apple 芯片的 Mac 上看日语直播或本地视频时，LiveTranslate 可以把对白和画面里的日文歌词翻译成简体中文。语音识别、画面识别和翻译都在本机完成，无需 API 密钥。
 
-**[下载 LiveTranslate 0.2.2（Apple 芯片版）](https://raw.githubusercontent.com/yjn0616/LiveTranslate/main/Releases/LiveTranslate-0.2.2-macOS-arm64.zip)** · [校验值](Releases/SHA256SUMS.txt) · [浏览源码](LiveTranslate/Sources)
+**[下载 LiveTranslate 0.2.2（Apple 芯片版）](https://raw.githubusercontent.com/yjn3724/LiveTranslate/main/Releases/LiveTranslate-0.2.2-macOS-arm64.zip)** · [校验值](Releases/SHA256SUMS.txt) · [浏览源码](LiveTranslate/Sources)
 
 ## 实际效果
 
